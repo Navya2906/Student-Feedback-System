@@ -1,0 +1,53 @@
+.dashboard {
+  padding: 20px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.feedback-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.feedback-table th, .feedback-table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.feedback-table th {
+  background-color: #f4f4f4;
+}
+
+.success-message {
+  font-size: 18px;
+  color: green;
+  animation: popUp 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes popUp {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .feedback-table, .feedback-table thead, .feedback-table tbody, .feedback-table th, .feedback-table td, .feedback-table tr {
+    display: block;
+    width: 100%;
+  }
+
+  .feedback-table tr {
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    padding: 10px;
+  }
+
+  .feedback-table td {
+    border: none;
+    padding: 8px 0;
+  }
+}
